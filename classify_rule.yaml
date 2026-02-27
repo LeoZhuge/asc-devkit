@@ -14,7 +14,6 @@ asc-devkit:
   team: "asc-devkit" ##组件名称
   src:
     release:
-      - impl
       - include
       - tools
     unrelease:
